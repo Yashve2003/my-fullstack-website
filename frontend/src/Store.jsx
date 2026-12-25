@@ -22,7 +22,9 @@ function Store() {
     };
 }, [showMobileMenu]);
   const [showLogoutToast, setShowLogoutToast] = useState(false);
-  const [showIntro, setShowIntro] = useState(true);
+const [showIntro, setShowIntro] = useState(() => {
+  return !localStorage.getItem("mystore_intro_seen");
+});
 
   const [isLoggedIn, setIsLoggedIn] = useState(() => {
     return Boolean(localStorage.getItem("token"));
@@ -36,13 +38,16 @@ function Store() {
     }
   });
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setShowIntro(false);
-    }, 4000);
+useEffect(() => {
+  if (!showIntro) return;
 
-    return () => clearTimeout(timer);
-  }, []);
+  const timer = setTimeout(() => {
+    localStorage.setItem("mystore_intro_seen", "true");
+    setShowIntro(false);
+  }, 4000);
+
+  return () => clearTimeout(timer);
+}, [showIntro]);
 
   // Customer notifications
   const [notifications, setNotifications] = useState([]);
