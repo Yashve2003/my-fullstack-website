@@ -16177,3 +16177,15 @@ body,
         right: 12px;
     }
 }
+.footer-developer-credit {
+    margin-top: 10px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: #999;
+}
+
+.footer-developer-credit strong {
+    color: #fff;
+    font-weight: 700;
+    margin-left: 5px;
+}

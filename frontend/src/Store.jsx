@@ -1519,11 +1519,21 @@ setTimeout(() => {
 
         </div>
 
-        {/* FOOTER BOTTOM */}
-        <div className="store-footer-bottom">
-          <p>© 2026 MY STORE. All rights reserved.</p>
-          <p>Made for a better shopping experience.</p>
-        </div>
+{/* FOOTER BOTTOM */}
+<div className="store-footer-bottom">
+
+  <p>© 2026 MY STORE. All rights reserved.</p>
+
+  <p>
+    Made for a better shopping experience.
+  </p>
+
+  <p className="footer-developer-credit">
+    DESIGNED & DEVELOPED BY
+    <strong> YASH VERMA</strong>
+  </p>
+
+</div>
       </footer>
 
     </div>
