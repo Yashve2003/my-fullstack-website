@@ -16108,3 +16108,72 @@ body,
         flex-shrink: 0;
     }
 }
+
+/* LUXURY CART SUCCESS NOTIFICATION */
+
+.cart-success-toast {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: min(360px, calc(100vw - 30px));
+    padding: 17px;
+    background: #111827;
+    color: #f5f0e7;
+    border: 1px solid #c8a96e;
+    border-radius: 10px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+    animation: cartToastIn 0.35s ease both;
+}
+
+.cart-success-icon {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border: 1px solid #c8a96e;
+    border-radius: 50%;
+    color: #c8a96e;
+}
+
+.cart-success-toast strong {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.cart-success-toast p {
+    margin: 4px 0 0;
+    color: #c9c5bc;
+    font-size: 12px;
+}
+
+.cart-success-toast button {
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    color: #c8a96e;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+@keyframes cartToastIn {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .cart-success-toast {
+        top: 12px;
+        right: 12px;
+    }
+}

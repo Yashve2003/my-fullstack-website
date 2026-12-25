@@ -254,6 +254,7 @@ function handleLogout() {
   });
 
   const [showCart, setShowCart] = useState(false);
+  const [cartToast, setCartToast] = useState("");
   // Automatically open cart when arriving from Product Details
   useEffect(() => {
     if (location.state?.openCart) {
@@ -486,11 +487,16 @@ function handleLogout() {
   }
   // ADD PRODUCT TO CART USING SALE PRICE
   function addToCart(product) {
+    
     if (product.stock <= 0) {
       alert("This product is out of stock.");
       return;
     }
+setCartToast(`${product.name} added to your bag`);
 
+setTimeout(() => {
+  setCartToast("");
+}, 2500);
     const salePrice = getDiscountedPrice(product);
 
     const existingItem = cart.find(
@@ -583,6 +589,22 @@ function handleLogout() {
   }
   return (
     <div className="website">
+      {cartToast && (
+  <div className="cart-success-toast">
+    <span className="cart-success-icon">✓</span>
+    <div>
+      <strong>Added to your bag</strong>
+      <p>{cartToast}</p>
+    </div>
+    <button
+      type="button"
+      onClick={() => setCartToast("")}
+      aria-label="Dismiss notification"
+    >
+      ×
+    </button>
+  </div>
+)}
 {showLogoutToast && (
   <div className="logout-toast">
     <div className="logout-toast-icon">✓</div>
