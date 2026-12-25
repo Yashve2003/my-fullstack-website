@@ -16072,3 +16072,39 @@ body,
         padding: 18px 12px !important;
     }
 }
+/* MOBILE STORE MENU SCROLL FIX */
+
+@media (max-width: 768px) {
+    .mobile-menu-overlay {
+        position: fixed !important;
+        inset: 0 !important;
+        overflow: hidden !important;
+        overscroll-behavior: contain;
+    }
+
+    .mobile-sidebar {
+        position: absolute !important;
+        top: 0 !important;
+        right: 0 !important;
+
+        width: min(340px, 88%) !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+
+        box-sizing: border-box !important;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-y: contain;
+        touch-action: pan-y;
+    }
+
+    .mobile-sidebar-links {
+        flex-shrink: 0;
+    }
+
+    .mobile-sidebar-footer {
+        flex-shrink: 0;
+    }
+}

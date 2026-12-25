@@ -10,6 +10,17 @@ function Store() {
   const location = useLocation();
 
   const [showMobileMenu, setShowMobileMenu] = useState(false);
+  useEffect(() => {
+    if (!showMobileMenu) return;
+
+    const previousOverflow = document.body.style.overflow;
+
+    document.body.style.overflow = "hidden";
+
+    return () => {
+        document.body.style.overflow = previousOverflow;
+    };
+}, [showMobileMenu]);
   const [showLogoutToast, setShowLogoutToast] = useState(false);
   const [showIntro, setShowIntro] = useState(true);
 
