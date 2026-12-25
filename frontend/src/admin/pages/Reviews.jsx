@@ -23,7 +23,7 @@ function Reviews() {
             }
 
             const response = await fetch(
-                "http://localhost:5000/api/reviews/admin/all",
+                "https://my-fullstack-website-039q.onrender.com/api/reviews/admin/all",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -158,7 +158,7 @@ function Reviews() {
             }
 
             const response = await fetch(
-                `http://localhost:5000/api/reviews/admin/${reviewId}`,
+                `https://my-fullstack-website-039q.onrender.com/api/reviews/admin/${reviewId}`,
                 {
                     method: "DELETE",
                     headers: {

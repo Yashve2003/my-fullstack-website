@@ -42,7 +42,7 @@ function Account() {
                 }
 
                 const response = await fetch(
-                    "http://localhost:5000/api/auth/profile",
+                    "https://my-fullstack-website-039q.onrender.com/api/auth/profile",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -82,7 +82,7 @@ function Account() {
                 const token = localStorage.getItem("token");
 
                 const response = await fetch(
-                    "http://localhost:5000/api/auth/addresses",
+                    "https://my-fullstack-website-039q.onrender.com/api/auth/addresses",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -173,7 +173,7 @@ function Account() {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                `http://localhost:5000/api/auth/addresses/${addressId}`,
+                `https://my-fullstack-website-039q.onrender.com/api/auth/addresses/${addressId}`,
                 {
                     method: "DELETE",
                     headers: {
@@ -206,7 +206,7 @@ function Account() {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                `http://localhost:5000/api/auth/addresses/${addressId}/default`,
+                `https://my-fullstack-website-039q.onrender.com/api/auth/addresses/${addressId}/default`,
                 {
                     method: "PATCH",
                     headers: {
@@ -222,7 +222,7 @@ function Account() {
             }
 
             const refreshResponse = await fetch(
-                "http://localhost:5000/api/auth/addresses",
+                "https://my-fullstack-website-039q.onrender.com/api/auth/addresses",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -261,8 +261,8 @@ function Account() {
             const token = localStorage.getItem("token");
 
             const url = editingAddressId
-                ? `http://localhost:5000/api/auth/addresses/${editingAddressId}`
-                : "http://localhost:5000/api/auth/addresses";
+                ? `https://my-fullstack-website-039q.onrender.com/api/auth/addresses/${editingAddressId}`
+                : "https://my-fullstack-website-039q.onrender.com/api/auth/addresses";
 
             const response = await fetch(url, {
                 method: editingAddressId ? "PUT" : "POST",
@@ -321,7 +321,7 @@ function Account() {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                "http://localhost:5000/api/auth/profile",
+                "https://my-fullstack-website-039q.onrender.com/api/auth/profile",
                 {
                     method: "PUT",
                     headers: {

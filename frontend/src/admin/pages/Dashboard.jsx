@@ -29,15 +29,15 @@ function Dashboard() {
 
  const [productResponse, orderResponse, inventoryResponse] =
   await Promise.all([
-    fetch("http://localhost:5000/api/products/stats", {
+    fetch("https://my-fullstack-website-039q.onrender.com/api/products/stats", {
       headers
     }),
 
-    fetch("http://localhost:5000/api/orders", {
+    fetch("https://my-fullstack-website-039q.onrender.com/api/orders", {
       headers
     }),
 
-    fetch("http://localhost:5000/api/products/admin/all", {
+    fetch("https://my-fullstack-website-039q.onrender.com/api/products/admin/all", {
       headers
     })
   ]);

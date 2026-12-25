@@ -48,7 +48,7 @@ function SalesAnalytics() {
                     throw new Error("Please log in as admin.");
                 }
 
-                let url = `http://localhost:5000/api/orders/analytics?period=${period}`;
+                let url = `https://my-fullstack-website-039q.onrender.com/api/orders/analytics?period=${period}`;
 
                 if (period === "custom") {
                     url += `&from=${encodeURIComponent(appliedFrom)}`;

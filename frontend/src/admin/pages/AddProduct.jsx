@@ -76,7 +76,7 @@ function AddProduct() {
         imageData.append("image", selectedImage);
 
         const uploadResponse = await fetch(
-          "http://localhost:5000/api/upload",
+          "https://my-fullstack-website-039q.onrender.com/api/upload",
           {
             method: "POST",
             body: imageData
@@ -98,7 +98,7 @@ function AddProduct() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/products",
+        "https://my-fullstack-website-039q.onrender.com/api/products",
         {
           method: "POST",
           headers: {

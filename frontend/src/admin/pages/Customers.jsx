@@ -21,7 +21,7 @@ function Customers() {
             }
 
             const response = await fetch(
-                "http://localhost:5000/api/auth/customers",
+                "https://my-fullstack-website-039q.onrender.com/api/auth/customers",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`

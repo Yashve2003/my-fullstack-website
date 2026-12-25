@@ -58,7 +58,7 @@ function Checkout() {
 
             try {
                 const response = await fetch(
-                    "http://localhost:5000/api/auth/addresses",
+                    "https://my-fullstack-website-039q.onrender.com/api/auth/addresses",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -138,7 +138,7 @@ function Checkout() {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/api/coupons/validate",
+                "https://my-fullstack-website-039q.onrender.com/api/coupons/validate",
                 {
                     method: "POST",
                     headers: {
@@ -199,7 +199,7 @@ function Checkout() {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/api/orders",
+                "https://my-fullstack-website-039q.onrender.com/api/orders",
                 {
                     method: "POST",
                     headers: {
@@ -253,7 +253,7 @@ function Checkout() {
 
                 if (!addressAlreadyExists) {
                     const addressResponse = await fetch(
-                        "http://localhost:5000/api/auth/addresses",
+                        "https://my-fullstack-website-039q.onrender.com/api/auth/addresses",
                         {
                             method: "POST",
                             headers: {

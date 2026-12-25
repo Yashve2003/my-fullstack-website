@@ -64,7 +64,7 @@ function handleLogout() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/notifications/${notificationId}/read`,
+        `https://my-fullstack-website-039q.onrender.com/api/notifications/${notificationId}/read`,
         {
           method: "PATCH",
           headers: {
@@ -97,7 +97,7 @@ function handleLogout() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/notifications/read-all",
+        "https://my-fullstack-website-039q.onrender.com/api/notifications/read-all",
         {
           method: "PATCH",
           headers: {
@@ -250,7 +250,7 @@ function handleLogout() {
 
   // Load products from MongoDB
   useEffect(() => {
-    fetch("http://localhost:5000/api/products")
+    fetch("https://my-fullstack-website-039q.onrender.com/api/products")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Could not load products");
@@ -280,7 +280,7 @@ function handleLogout() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/notifications",
+          "https://my-fullstack-website-039q.onrender.com/api/notifications",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -319,7 +319,7 @@ function handleLogout() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/wishlist",
+          "https://my-fullstack-website-039q.onrender.com/api/wishlist",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -383,8 +383,8 @@ function handleLogout() {
 
         const response = await fetch(
           alreadySaved
-            ? `http://localhost:5000/api/wishlist/${product._id}`
-            : "http://localhost:5000/api/wishlist",
+            ? `https://my-fullstack-website-039q.onrender.com/api/wishlist/${product._id}`
+            : "https://my-fullstack-website-039q.onrender.com/api/wishlist",
           {
             method: alreadySaved ? "DELETE" : "POST",
             headers: {
@@ -438,7 +438,7 @@ function handleLogout() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          `http://localhost:5000/api/wishlist/${id}`,
+          `https://my-fullstack-website-039q.onrender.com/api/wishlist/${id}`,
           {
             method: "DELETE",
             headers: {

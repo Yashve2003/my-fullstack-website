@@ -53,7 +53,7 @@ const productSalePrice = Math.round(
     useEffect(() => {
         async function fetchProduct() {
             try {
-                const response = await fetch("http://localhost:5000/api/products");
+                const response = await fetch("https://my-fullstack-website-039q.onrender.com/api/products");
 
                 if (!response.ok) {
                     throw new Error("Could not load product.");
@@ -81,7 +81,7 @@ const productSalePrice = Math.round(
     async function fetchReviews() {
         try {
             const response = await fetch(
-                `http://localhost:5000/api/reviews/${id}`
+                `https://my-fullstack-website-039q.onrender.com/api/reviews/${id}`
             );
 
             if (!response.ok) {
@@ -122,8 +122,8 @@ const productSalePrice = Math.round(
 
         try {
             const url = editingReviewId
-                ? `http://localhost:5000/api/reviews/${editingReviewId}`
-                : `http://localhost:5000/api/reviews/${id}`;
+                ? `https://my-fullstack-website-039q.onrender.com/api/reviews/${editingReviewId}`
+                : `https://my-fullstack-website-039q.onrender.com/api/reviews/${id}`;
 
             const response = await fetch(url, {
                 method: editingReviewId ? "PUT" : "POST",
@@ -185,7 +185,7 @@ const productSalePrice = Math.round(
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/reviews/${reviewId}`,
+                `https://my-fullstack-website-039q.onrender.com/api/reviews/${reviewId}`,
                 {
                     method: "DELETE",
                     headers: {

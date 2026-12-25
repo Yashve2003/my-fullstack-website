@@ -26,7 +26,7 @@ function CustomerOrderDetails() {
                 }
 
                 const response = await fetch(
-                    `http://localhost:5000/api/orders/my-orders/${id}`,
+                    `https://my-fullstack-website-039q.onrender.com/api/orders/my-orders/${id}`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`,
@@ -66,7 +66,7 @@ function CustomerOrderDetails() {
             setReordering(true);
 
             const response = await fetch(
-                "http://localhost:5000/api/products"
+                "https://my-fullstack-website-039q.onrender.com/api/products"
             );
 
             if (!response.ok) {

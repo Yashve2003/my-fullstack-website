@@ -46,7 +46,7 @@ function Coupons() {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/api/coupons",
+                "https://my-fullstack-website-039q.onrender.com/api/coupons",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -116,8 +116,8 @@ function Coupons() {
 
             const response = await fetch(
                 editingId
-                    ? `http://localhost:5000/api/coupons/${editingId}`
-                    : "http://localhost:5000/api/coupons",
+                    ? `https://my-fullstack-website-039q.onrender.com/api/coupons/${editingId}`
+                    : "https://my-fullstack-website-039q.onrender.com/api/coupons",
                 {
                     method: editingId ? "PUT" : "POST",
                     headers: {
@@ -188,7 +188,7 @@ function Coupons() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/coupons/${coupon._id}/status`,
+                `https://my-fullstack-website-039q.onrender.com/api/coupons/${coupon._id}/status`,
                 {
                     method: "PATCH",
                     headers: {
@@ -234,7 +234,7 @@ function Coupons() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/coupons/${coupon._id}`,
+                `https://my-fullstack-website-039q.onrender.com/api/coupons/${coupon._id}`,
                 {
                     method: "DELETE",
                     headers: {

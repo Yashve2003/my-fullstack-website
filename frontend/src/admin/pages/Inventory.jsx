@@ -8,7 +8,7 @@ function Inventory() {
   async function loadProducts() {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/products"
+        "https://my-fullstack-website-039q.onrender.com/api/products"
       );
 
       if (!response.ok) {
@@ -40,7 +40,7 @@ function Inventory() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/products/${product._id}`,
+        `https://my-fullstack-website-039q.onrender.com/api/products/${product._id}`,
         {
           method: "PUT",
           headers: {

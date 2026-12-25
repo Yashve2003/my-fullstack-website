@@ -22,7 +22,7 @@ function EditProduct() {
 
   // GET EXISTING PRODUCT DETAILS
   useEffect(() => {
-    fetch(`http://localhost:5000/api/products/${id}`)
+    fetch(`https://my-fullstack-website-039q.onrender.com/api/products/${id}`)
       .then((response) => {
         if (!response.ok) {
           throw new Error("Product not found");
@@ -84,7 +84,7 @@ function EditProduct() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/products/${id}`,
+        `https://my-fullstack-website-039q.onrender.com/api/products/${id}`,
         {
           method: "PUT",
           headers: {

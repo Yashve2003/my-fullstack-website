@@ -89,7 +89,7 @@ const [importResult, setImportResult] = useState(null);
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/products/admin/all",
+        "https://my-fullstack-website-039q.onrender.com/api/products/admin/all",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -229,7 +229,7 @@ async function handleImportProducts() {
     }
 
     const response = await fetch(
-      "http://localhost:5000/api/products/bulk-import",
+      "https://my-fullstack-website-039q.onrender.com/api/products/bulk-import",
       {
         method: "POST",
         headers: {
@@ -287,7 +287,7 @@ async function handleImportProducts() {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/products/${product._id}/status`,
+        `https://my-fullstack-website-039q.onrender.com/api/products/${product._id}/status`,
         {
           method: "PATCH",
           headers: {
@@ -336,7 +336,7 @@ async function handleImportProducts() {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/products/${id}`,
+        `https://my-fullstack-website-039q.onrender.com/api/products/${id}`,
         {
           method: "DELETE",
           headers: {
@@ -479,7 +479,7 @@ async function handleImportProducts() {
         productsToUpdate.map(async (product) => {
           try {
             const response = await fetch(
-              `http://localhost:5000/api/products/${product._id}/status`,
+              `https://my-fullstack-website-039q.onrender.com/api/products/${product._id}/status`,
               {
                 method: "PATCH",
                 headers: {

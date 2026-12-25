@@ -94,7 +94,7 @@ function OrderDetails() {
                 }
 
                 const response = await fetch(
-                    `http://localhost:5000/api/orders/${id}`,
+                    `https://my-fullstack-website-039q.onrender.com/api/orders/${id}`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -133,7 +133,7 @@ function OrderDetails() {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                `http://localhost:5000/api/orders/${id}/status`,
+                `https://my-fullstack-website-039q.onrender.com/api/orders/${id}/status`,
                 {
                     method: "PUT",
                     headers: {
